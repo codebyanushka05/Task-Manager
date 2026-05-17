@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To Do App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Dark Mode -->
+        <button onclick="toggleDarkMode()" id="darkBtn">
+            <span class="material-symbols-outlined">dark_mode</span>
+        </button>
+
+        <h1>My Tasks</h1>
+
+        <!-- Counter -->
+        <div id="taskCounter"></div>
+
+        <!-- Input -->
+        <div class="input-box">
+
+            <input type="text" id="taskInput" placeholder="Enter task">
+
+            <input type="datetime-local" id="taskTime">
+
+            <input type="text" id="taskDuration" placeholder="Duration">
+
+            <select id="priority">
+                <option value="low">🟢 Low</option>
+                <option value="medium">🟡 Medium</option>
+                <option value="high">🔴 High</option>
+            </select>
+
+            <button onclick="addTask()">
+                <span class="material-symbols-outlined">add</span>
+            </button>
+
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button onclick="setFilter('all')">All</button>
+            <button onclick="setFilter('active')">Active</button>
+            <button onclick="setFilter('completed')">Completed</button>
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

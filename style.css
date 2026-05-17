@@ -1,0 +1,134 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #fda4b9, #d1a9fa);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: 0.3s;
+}
+
+/* CONTAINER */
+.container {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 25px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* DARK MODE BUTTON */
+#darkBtn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+  border: none;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(255,255,255,0.2);
+  color: white;
+  cursor: pointer;
+}
+
+/* INPUT SECTION */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-box input,
+.input-box select {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+
+.input-box button {
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: white;
+  color: #6c4ab6;
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.filters button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* TASK ITEM */
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  animation: fadeIn 0.3s ease;
+}
+
+/* TASK TEXT */
+.task-text {
+  flex: 1;
+}
+
+/* DONE */
+.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+/* ACTION BUTTONS */
+.task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.task-actions button {
+  border: none;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+/* DARK MODE */
+body.dark {
+  background: linear-gradient(135deg, #1e1e2f, #111);
+}
+
+body.dark .container {
+  background: rgba(0,0,0,0.4);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
